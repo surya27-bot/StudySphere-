@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navel Digital Learning - AI Tutor</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #f8fafc;
+      --container-bg: #ffffff;
+      --text-color: #1e293b;
+      --primary-color: #2563eb;
+      --nav-bg: #ffffff;
+      --nav-text: #64748b;
+      --border-color: #e2e8f0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .themed-card {
+      background-color: var(--container-bg);
+      color: var(--text-color);
+      border-color: var(--border-color);
+    }
+
+    .themed-nav {
+      background-color: var(--nav-bg);
+      border-color: var(--border-color);
+    }
+
+    .themed-input {
+      background-color: var(--container-bg);
+      color: var(--text-color);
+      border-color: var(--border-color);
+    }
+
+    .themed-text {
+      color: var(--text-color);
+    }
+
+    .themed-primary-text {
+      color: var(--primary-color);
+    }
+
+    .themed-border {
+      border-color: var(--border-color);
+    }
+
+    /* Custom Scrollbar */
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 10px;
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0"
+  }
+}
+</script>
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "name": "StudySphere🎓",
+  "description": "An AI-powered educational hub for rural students featuring personalized tutoring, real-time voice interaction, and multilingual translation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
